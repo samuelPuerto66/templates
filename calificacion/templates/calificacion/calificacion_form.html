@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% block content %}
-  <h2>Crear Calificación</h2>
+  <h1 class="h4 mb-3">Crear Calificación</h1>
   <form method="post">{% csrf_token %}
     {{ form.as_p }}
-    <button type="submit">Guardar</button>
+    <button type="submit" class="btn btn-primary">Guardar</button>
   </form>
-  <a href="{% url 'calificacion:list' %}">Volver</a>
+  <a class="btn btn-secondary mt-2" href="{% url 'calificacion:list' %}">Volver</a>
 {% endblock %}

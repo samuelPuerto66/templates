@@ -1,0 +1,8 @@
+/* Small custom styles to complement the project base and Bootstrap */
+body { color: #333; }
+.site-header a { font-size: 1rem; }
+.app-container { padding: 24px; }
+.messages .alert { margin-bottom: 0.5rem; }
+.h4 { margin-bottom: 0.75rem; }
+.table td, .table th { vertical-align: middle; }
+.btn-sm { padding: 4px 8px; font-size: 0.8rem; }

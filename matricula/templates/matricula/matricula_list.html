@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% block title %}Matrículas{% endblock %}
 {% block content %}
-<h1>Matrículas</h1>
-<p><a class="btn" href="{% url 'matricula:nuevo' %}">Nueva Matrícula</a></p>
+<h1 class="h4 mb-3">Matrículas</h1>
+<p><a class="btn btn-primary" href="{% url 'matricula:nuevo' %}">Nueva Matrícula</a></p>
 
-<table>
+<table class="table table-striped table-hover">
   <thead><tr><th>ID</th><th>Estudiante</th><th>Sesión</th><th>Fecha</th><th>Acciones</th></tr></thead>
   <tbody>
     {% for m in matriculas %}
@@ -13,7 +13,7 @@
       <td>{{ m.estudiante }}</td>
       <td>{{ m.clase_sesion }}</td>
       <td>{{ m.fecha_inscripcion }}</td>
-      <td><a href="{% url 'matricula:borrar' m.pk %}">Borrar</a></td>
+      <td><a class="btn btn-sm btn-danger" href="{% url 'matricula:borrar' m.pk %}">Borrar</a></td>
     </tr>
     {% empty %}
     <tr><td colspan="5">No hay matrículas</td></tr>

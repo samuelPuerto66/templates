@@ -2,7 +2,7 @@
 {% block title %}Confirmar Borrado{% endblock %}
 
 {% block content %}
-  <h1>Confirmar borrado</h1>
+  <h1 class="h4 mb-3">Confirmar borrado</h1>
 
   <p>¿Estás seguro que quieres <strong>borrar permanentemente</strong> este aula?</p>
 
@@ -17,8 +17,8 @@
 
   <form method="post" action="">
     {% csrf_token %}
-    <button type="submit">Sí, borrar permanentemente</button>
-    <a href="{% url 'aula:listar' %}">Cancelar</a>
+    <button type="submit" class="btn btn-danger">Sí, borrar permanentemente</button>
+    <a class="btn btn-secondary" href="{% url 'aula:listar' %}">Cancelar</a>
   </form>
 
   <!-- JS opcional: confirmación extra (no sustituye al POST) -->

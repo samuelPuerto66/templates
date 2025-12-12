@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% block content %}
-  <h2>¿Seguro quieres borrar esta calificación?</h2>
+  <h1 class="h4 mb-3">¿Seguro quieres borrar esta calificación?</h1>
   <p>{{ object }}</p>
   <form method="post">{% csrf_token %}
-    <button type="submit">Sí, borrar</button>
+    <button type="submit" class="btn btn-danger">Sí, borrar</button>
   </form>
-  <a href="{% url 'calificacion:list' %}">Cancelar</a>
+  <a class="btn btn-secondary mt-2" href="{% url 'calificacion:list' %}">Cancelar</a>
 {% endblock %}

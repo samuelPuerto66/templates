@@ -1,13 +1,15 @@
 {% extends "base.html" %}
 {% block title %}Calificaciones{% endblock %}
 {% block content %}
-  <h2>Calificaciones</h2>
-  <a href="{% url 'calificacion:create' %}">Crear nueva</a>
-  <ul>
+  <h1 class="h4 mb-3">Calificaciones</h1>
+  <a class="btn btn-primary mb-2" href="{% url 'calificacion:create' %}">Crear nueva</a>
+  <ul class="list-group">
     {% for c in calificaciones %}
-      <li>
+      <li class="list-group-item d-flex justify-content-between align-items-center">
         <a href="{% url 'calificacion:detail' c.pk %}">{{ c }}</a>
-        — <a href="{% url 'calificacion:delete' c.pk %}">Borrar</a>
+        <div>
+          <a class="btn btn-sm btn-danger" href="{% url 'calificacion:delete' c.pk %}">Borrar</a>
+        </div>
       </li>
     {% empty %}
       <li>No hay calificaciones aún.</li>

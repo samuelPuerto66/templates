@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% block title %}Profesores{% endblock %}
 {% block content %}
-<h1>Profesores</h1>
-<p><a class="btn" href="{% url 'profesor:nuevo' %}">Nuevo Profesor</a></p>
+<h1 class="h4 mb-3">Profesores</h1>
+<p><a class="btn btn-primary" href="{% url 'profesor:nuevo' %}">Nuevo Profesor</a></p>
 
-<table>
+<table class="table table-striped table-hover">
   <thead><tr><th>Apellido</th><th>Nombre</th><th>Email</th><th>Departamento</th><th>Contratación</th><th>Acciones</th></tr></thead>
   <tbody>
   {% for p in profesores %}
@@ -14,7 +14,7 @@
       <td>{{ p.email }}</td>
       <td>{{ p.departamento }}</td>
       <td>{{ p.fecha_contratacion }}</td>
-      <td><a href="{% url 'profesor:borrar' p.pk %}">Borrar</a></td>
+      <td><a class="btn btn-sm btn-danger" href="{% url 'profesor:borrar' p.pk %}">Borrar</a></td>
     </tr>
   {% empty %}
     <tr><td colspan="6">No hay profesores</td></tr>
